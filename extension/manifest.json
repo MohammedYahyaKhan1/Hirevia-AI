@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Hirevia AI Job Clipper",
+  "version": "1.0.0",
+  "description": "Save visible job details or JobPosting structured data to your private Hirevia AI saved jobs on explicit click only.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Save job to Hirevia AI"
+  }
+}

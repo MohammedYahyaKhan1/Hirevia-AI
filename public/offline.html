@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#152445" />
+    <title>Offline | Hirevia AI</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #f5f7fb;
+        color: #152445;
+        padding: 20px;
+      }
+      main {
+        max-width: 460px;
+        width: 100%;
+        background: #ffffff;
+        border: 1px solid #dbe2ee;
+        border-radius: 14px;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      h1 { margin: 0 0 10px; font-size: 24px; }
+      p { line-height: 1.55; color: #475569; }
+      button {
+        margin-top: 12px;
+        background: #152445;
+        color: #ffffff;
+        border: 0;
+        border-radius: 8px;
+        padding: 10px 16px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>You are offline</h1>
+      <p>Hirevia AI cannot reach the server right now. For your privacy, authenticated applications, documents, and account pages are never stored in the shared offline cache.</p>
+      <p>Reconnect to the internet and retry to access your latest records.</p>
+      <button type="button" onclick="location.reload()">Try again</button>
+    </main>
+  </body>
+</html>

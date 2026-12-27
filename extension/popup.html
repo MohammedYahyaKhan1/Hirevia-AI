@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Save to Hirevia AI</title>
+  </head>
+  <body>
+    <main>
+      <h1>Save to Hirevia AI</h1>
+      <p class="muted">Reads only the active tab when you click the button. No browsing history is collected.</p>
+
+      <details id="auth-panel">
+        <summary>Connection settings</summary>
+        <label>Hirevia AI origin
+          <input id="origin" type="url" value="http://127.0.0.1:3000" placeholder="http://127.0.0.1:3000" />
+        </label>
+        <label>Extension token (<code>slx_...</code>)
+          <input id="token" type="password" autocomplete="off" placeholder="Create under Browser extension in Hirevia AI" />
+        </label>
+        <button id="save-auth" type="button">Save connection</button>
+      </details>
+
+      <div class="actions">
+        <button id="read-page" type="button">Read current page</button>
+      </div>
+
+      <p id="status" role="status"></p>
+      <p id="error" role="alert"></p>
+
+      <form id="job-form">
+        <label>Company *<input id="company" required maxlength="80" /></label>
+        <label>Role *<input id="role" required maxlength="100" /></label>
+        <label>Location<input id="location" maxlength="100" /></label>
+        <label>Work mode
+          <select id="workMode">
+            <option value="any">Any</option>
+            <option value="remote">Remote</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="onsite">On-site</option>
+          </select>
+        </label>
+        <label>Job URL<input id="sourceUrl" type="url" maxlength="2048" placeholder="https://" /></label>
+        <label>Requisition / External ID<input id="requisitionId" maxlength="100" /></label>
+        <label>Notes<textarea id="notes" rows="2" maxlength="1000"></textarea></label>
+        <div class="actions">
+          <button type="submit" class="primary">Save job</button>
+          <button id="cancel" type="button">Cancel</button>
+        </div>
+      </form>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

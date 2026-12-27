@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#152445" />
+    <meta
+      name="description"
+      content="An intelligent, AI-powered career management platform designed to help students and job seekers track job applications, manage campus placements, prepare for interviews, analyze career progress, and make informed career decisions."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hirevia AI | Intelligent Career &amp; Placement Management" />
+    <meta
+      property="og:description"
+      content="Your Journey from Application to Offer. Track job applications, manage campus placements, prepare for interviews, and make informed career decisions."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Hirevia AI | Intelligent Career &amp; Placement Management" />
+    <meta
+      name="twitter:description"
+      content="Your Journey from Application to Offer. Track job applications, manage campus placements, and prepare for interviews."
+    />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <script>
+      // Resolve the preference before loading any styles or the React bundle.
+      try {
+        const choice = localStorage.getItem("shortlane-theme");
+        if (choice === "light" || choice === "dark") document.documentElement.dataset.theme = choice;
+      } catch {
+        // Storage may be unavailable. The stylesheet follows the device by default.
+      }
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>Hirevia AI | Intelligent Career &amp; Placement Management</title>
+  </head>
+  <body style="margin: 0">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
